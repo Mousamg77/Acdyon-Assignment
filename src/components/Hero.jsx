@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, PlayCircle } from 'lucide-react';
+import { ArrowRight, Play } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -13,11 +13,11 @@ export default function Hero() {
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <button className="w-full sm:w-auto px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white rounded-xl font-semibold transition-all shadow-lg hover:shadow-brand-500/25 flex items-center justify-center gap-2">
+          <button onClick={() => document.getElementById('cta')?.scrollIntoView({behavior: 'smooth'})} className="w-full sm:w-auto px-8 py-4 bg-brand-500 hover:bg-brand-600 text-white rounded-xl font-semibold transition-all shadow-lg hover:shadow-brand-500/25 flex items-center justify-center gap-2">
             Start Building <ArrowRight size={20} />
           </button>
-          <button className="w-full sm:w-auto px-8 py-4 bg-white text-slate-700 hover:bg-slate-50 border border-slate-200 rounded-xl font-semibold transition-all flex items-center justify-center gap-2 shadow-sm">
-            <PlayCircle size={20} className="text-slate-400" /> Explore Demo
+          <button onClick={() => document.getElementById('product')?.scrollIntoView({behavior: 'smooth'})} className="w-full sm:w-auto px-8 py-4 bg-white text-slate-700 hover:bg-slate-50 border border-slate-200 rounded-xl font-semibold transition-all flex items-center justify-center gap-2 shadow-sm">
+            <Play size={20} className="text-slate-400" /> Explore Demo
           </button>
         </div>
       </div>

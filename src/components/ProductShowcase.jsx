@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Github, Play, Box } from 'lucide-react';
+import { GitCommit, Play, Box } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function ProductShowcase() {
@@ -16,7 +16,7 @@ export default function ProductShowcase() {
       title: 'Syncs with your code.',
       img: 'https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?q=80&w=2000&auto=format&fit=crop',
       desc: 'Deep GitHub integration maps commits directly to tasks.',
-      icon: <Github className="text-slate-900" size={24} />
+      icon: <GitCommit className="text-slate-900" size={24} />
     },
     deployments: {
       title: 'Ship with confidence.',

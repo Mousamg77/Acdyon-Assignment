@@ -35,8 +35,7 @@ export default function Navbar() {
           <div className="hidden md:flex items-center space-x-8">
             <a href="#product" className="text-slate-600 hover:text-slate-900 transition-colors text-sm font-medium">Product</a>
             <a href="#features" className="text-slate-600 hover:text-slate-900 transition-colors text-sm font-medium">Features</a>
-            <a href="#pricing" className="text-slate-600 hover:text-slate-900 transition-colors text-sm font-medium">Pricing</a>
-            <button className="bg-brand-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-brand-600 transition-colors">
+            <button onClick={() => document.getElementById('cta')?.scrollIntoView({behavior: 'smooth'})} className="bg-brand-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-brand-600 transition-colors">
               Get Started
             </button>
           </div>
@@ -56,10 +55,9 @@ export default function Navbar() {
       {/* Mobile Nav */}
       {isOpen && (
         <div className="md:hidden bg-white border-b border-slate-100 px-4 pt-2 pb-6 space-y-4">
-          <a href="#product" className="block text-slate-600 text-base font-medium">Product</a>
-          <a href="#features" className="block text-slate-600 text-base font-medium">Features</a>
-          <a href="#pricing" className="block text-slate-600 text-base font-medium">Pricing</a>
-          <button className="w-full bg-brand-500 text-white px-4 py-2 rounded-lg text-base font-medium hover:bg-brand-600 transition-colors">
+          <a href="#product" onClick={() => setIsOpen(false)} className="block text-slate-600 text-base font-medium">Product</a>
+          <a href="#features" onClick={() => setIsOpen(false)} className="block text-slate-600 text-base font-medium">Features</a>
+          <button onClick={() => { setIsOpen(false); document.getElementById('cta')?.scrollIntoView({behavior: 'smooth'}); }} className="w-full bg-brand-500 text-white px-4 py-2 rounded-lg text-base font-medium hover:bg-brand-600 transition-colors">
             Get Started
           </button>
         </div>

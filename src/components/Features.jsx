@@ -1,10 +1,10 @@
 import React from 'react';
-import { KanbanSquare, Rocket, LineChart } from 'lucide-react';
+import { Layout, Rocket, LineChart } from 'lucide-react';
 
 export default function Features() {
   const features = [
     {
-      icon: <KanbanSquare size={24} className="text-brand-500" />,
+      icon: <Layout size={24} className="text-brand-500" />,
       title: 'Project Management',
       description: 'Organize projects, milestones and priorities without losing context across teams.',
     },
